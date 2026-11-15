@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-08T07:06:14.188Z",
+  "generatedAt": "2026-11-15T07:43:22.395Z",
   "productScope": "Men's electric shavers in Japan",
   "language": "en",
   "sources": [
@@ -10,7 +10,7 @@
       "rankingType": "Editorial comparison ranking",
       "locale": "ja-JP",
       "status": "ok",
-      "checkedAt": "2026-11-08T07:06:12.139Z",
+      "checkedAt": "2026-11-15T07:43:20.422Z",
       "sourceUpdatedAt": null,
       "error": null,
       "items": [
@@ -19,7 +19,7 @@
           "titleOriginal": "P&Gジャパン BRAUN ｜ 電気シェーバー シリーズ5 ｜ 52-M1200s",
           "titleDisplay": "P&Gジャパン BRAUN ｜ 電気シェーバー シリーズ5 ｜ 52-M1200s",
           "brand": "P&Gジャパン",
-          "price": "¥8,948",
+          "price": "¥10,790",
           "rating": "3.85",
           "reviewCount": "3",
           "productUrl": "https://my-best.com/213",
@@ -41,7 +41,7 @@
           "titleOriginal": "フィリップス 5000シリーズ ｜ ウェット＆ドライ電動シェーバー ｜ S5445/03",
           "titleDisplay": "フィリップス 5000シリーズ ｜ ウェット＆ドライ電動シェーバー ｜ S5445/03",
           "brand": "フィリップス",
-          "price": "¥9,800",
+          "price": "¥10,180",
           "rating": "3.27",
           "reviewCount": "3",
           "productUrl": "https://my-best.com/213",
@@ -49,17 +49,6 @@
         },
         {
           "rank": 4,
-          "titleOriginal": "パナソニック ラムダッシュ ｜ ES-L361D-S",
-          "titleDisplay": "パナソニック ラムダッシュ ｜ ES-L361D-S",
-          "brand": "パナソニック",
-          "price": "¥15,600",
-          "rating": "4.33",
-          "reviewCount": "3",
-          "productUrl": "https://my-best.com/213",
-          "signature": "パナソニック ラムダッシュ es l361d s"
-        },
-        {
-          "rank": 5,
           "titleOriginal": "P&Gジャパン BRAUN ｜ NEVOシルクシェーバー ｜ NEVO11010C",
           "titleDisplay": "P&Gジャパン BRAUN ｜ NEVOシルクシェーバー ｜ NEVO11010C",
           "brand": "P&Gジャパン",
@@ -70,18 +59,18 @@
           "signature": "p gジャパン braun nevoシルクシェーバー nevo11010c"
         },
         {
-          "rank": 6,
-          "titleOriginal": "パナソニック ラムダッシュ ｜ パームイン ｜ ES-PV6A-K",
-          "titleDisplay": "パナソニック ラムダッシュ ｜ パームイン ｜ ES-PV6A-K",
+          "rank": 5,
+          "titleOriginal": "パナソニック ラムダッシュ ｜ ES-L361D-S",
+          "titleDisplay": "パナソニック ラムダッシュ ｜ ES-L361D-S",
           "brand": "パナソニック",
-          "price": "¥31,800",
-          "rating": "3.99",
+          "price": "¥15,505",
+          "rating": "4.33",
           "reviewCount": "3",
-          "productUrl": "https://my-best.com/products/1610635",
-          "signature": "パナソニック ラムダッシュ パームイン es pv6a k"
+          "productUrl": "https://my-best.com/213",
+          "signature": "パナソニック ラムダッシュ es l361d s"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "titleOriginal": "P&Gジャパン BRAUN ｜ シリーズ9 Sport+ ｜ 9360cc",
           "titleDisplay": "P&Gジャパン BRAUN ｜ シリーズ9 Sport+ ｜ 9360cc",
           "brand": "P&Gジャパン",
@@ -92,26 +81,37 @@
           "signature": "p gジャパン braun シリーズ9 sport 9360cc"
         },
         {
+          "rank": 7,
+          "titleOriginal": "パナソニック ラムダッシュ ｜ パームイン ｜ ES-PV6A-K",
+          "titleDisplay": "パナソニック ラムダッシュ ｜ パームイン ｜ ES-PV6A-K",
+          "brand": "パナソニック",
+          "price": "¥31,800",
+          "rating": "3.99",
+          "reviewCount": "3",
+          "productUrl": "https://my-best.com/products/1610635",
+          "signature": "パナソニック ラムダッシュ パームイン es pv6a k"
+        },
+        {
           "rank": 8,
+          "titleOriginal": "フィリップス 9000シリーズ ｜ ウェット＆ドライ電動シェーバー ｜ S9696/50",
+          "titleDisplay": "フィリップス 9000シリーズ ｜ ウェット＆ドライ電動シェーバー ｜ S9696/50",
+          "brand": "フィリップス",
+          "price": "¥25,191",
+          "rating": "3.44",
+          "reviewCount": "3",
+          "productUrl": "https://my-best.com/213",
+          "signature": "フィリップス 9000シリーズ ウェット ドライ電動シェーバー s9696 50"
+        },
+        {
+          "rank": 9,
           "titleOriginal": "パナソニック ラムダッシュ ｜ PRO 6枚刃 ｜ ES-L690U",
           "titleDisplay": "パナソニック ラムダッシュ ｜ PRO 6枚刃 ｜ ES-L690U",
           "brand": "パナソニック",
-          "price": "¥60,171",
+          "price": "¥60,479",
           "rating": "4.76",
           "reviewCount": "3",
           "productUrl": "https://my-best.com/products/4116100",
           "signature": "パナソニック ラムダッシュ pro 6枚刃 es l690u"
-        },
-        {
-          "rank": 9,
-          "titleOriginal": "P&Gジャパン BRAUN ｜ シリーズ7 ｜ 72-C7500cc",
-          "titleDisplay": "P&Gジャパン BRAUN ｜ シリーズ7 ｜ 72-C7500cc",
-          "brand": "P&Gジャパン",
-          "price": "¥20,843",
-          "rating": "4.26",
-          "reviewCount": "3",
-          "productUrl": "https://my-best.com/213",
-          "signature": "p gジャパン braun シリーズ7 72 c7500cc"
         },
         {
           "rank": 10,
@@ -133,23 +133,34 @@
       "rankingType": "Category sales ranking",
       "locale": "ja-JP",
       "status": "ok",
-      "checkedAt": "2026-11-08T07:06:13.762Z",
+      "checkedAt": "2026-11-15T07:43:21.986Z",
       "sourceUpdatedAt": null,
       "error": null,
       "items": [
         {
           "rank": 1,
-          "titleOriginal": "ブラウン BRAUN メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310S 1台 P＆G 髭剃り 水洗い 深剃り 電気シェーバー",
-          "titleDisplay": "ブラウン BRAUN メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310S 1台 P＆G 髭剃り 水洗い 深剃り 電気シェーバー",
+          "titleOriginal": "ブラウン BRAUN メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310S 1台 P＆G 髭剃り 水洗い 深剃り 電気シェーバー 髭剃り",
+          "titleDisplay": "ブラウン BRAUN メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310S 1台 P＆G 髭剃り 水洗い 深剃り 電気シェーバー 髭剃り",
           "brand": "ブラウン",
           "price": "5,140 円",
           "rating": null,
           "reviewCount": null,
           "productUrl": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/x218266/",
-          "signature": "ブラウン braun メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310s 1台 p g 髭剃り 水洗い 深剃り 電気シェーバー"
+          "signature": "ブラウン braun メンズシェーバー シリーズ3 3枚刃 お風呂剃り対応 310s 1台 p g 髭剃り 水洗い 深剃り 電気シェーバー 髭剃り"
         },
         {
           "rank": 2,
+          "titleOriginal": "貝印（KAI）携帯用メンズシェーバー ポケシェーバー POCKESHAVER KQ0369 旅行 持ち運び 電気シェーバー 電気シェーバー 髭剃り",
+          "titleDisplay": "貝印 KAI 携帯用メンズシェーバー ポケシェーバー POCKESHAVER KQ0369 旅行 持ち運び 電気シェーバー 電気シェーバー 髭剃り",
+          "brand": "貝印",
+          "price": "1,280 円",
+          "rating": null,
+          "reviewCount": null,
+          "productUrl": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/2115901/",
+          "signature": "貝印 kai 携帯用メンズシェーバー ポケシェーバー pockeshaver kq0369 旅行 持ち運び 電気シェーバー 電気シェーバー 髭剃り"
+        },
+        {
+          "rank": 3,
           "titleOriginal": "【美容家電セール】ブラウン BRAUN 携帯用メンズシェーバー モバイルシェーブ 1枚刃 まるごと水洗い M-90 1台 P＆G 旅行 持ち運び",
           "titleDisplay": "美容家電セール ブラウン BRAUN 携帯用メンズシェーバー モバイルシェーブ 1枚刃 まるごと水洗い M-90 1台 P＆G 旅行 持ち運び",
           "brand": "ブラウン",
@@ -160,7 +171,18 @@
           "signature": "美容家電セール ブラウン braun 携帯用メンズシェーバー モバイルシェーブ 1枚刃 まるごと水洗い m 90 1台 p g 旅行 持ち運び"
         },
         {
-          "rank": 5,
+          "rank": 4,
+          "titleOriginal": "日立 シェーバー RMH-F470BR 1台",
+          "titleDisplay": "日立 シェーバー RMH-F470BR 1台",
+          "brand": null,
+          "price": "11,480 円",
+          "rating": null,
+          "reviewCount": null,
+          "productUrl": "https://lohaco.yahoo.co.jp/store/h-lohaco/item/akr8980/",
+          "signature": "日立 シェーバー rmh f470br 1台"
+        },
+        {
+          "rank": 6,
           "titleOriginal": "KOIZUMI USB充電式 ノーズ＆フェイスシェーバー KLC0851W 1個",
           "titleDisplay": "KOIZUMI USB充電式 ノーズ＆フェイスシェーバー KLC0851W 1個",
           "brand": "コイズミ",
@@ -179,7 +201,7 @@
       "rankingType": "Popular sales ranking",
       "locale": "ja-JP",
       "status": "ok",
-      "checkedAt": "2026-11-08T07:06:14.186Z",
+      "checkedAt": "2026-11-15T07:43:22.392Z",
       "sourceUpdatedAt": "2026年10月23日",
       "error": null,
       "items": [
@@ -199,7 +221,7 @@
           "titleOriginal": "ラムダッシュ パームイン ES-P530U-K [マットブラック]",
           "titleDisplay": "ラムダッシュ パームイン ES-P530U-K [マットブラック]",
           "brand": "パナソニック",
-          "price": "¥28,000",
+          "price": "¥26,999",
           "rating": "―",
           "reviewCount": "0",
           "productUrl": "https://kakaku.com/item/K0001795031/?lid=20190108pricemenu_ranking_1_pricedown",
@@ -207,28 +229,6 @@
         },
         {
           "rank": 3,
-          "titleOriginal": "ブラウン シリーズ5 52-A1200s [アズールブルー]",
-          "titleDisplay": "ブラウン シリーズ5 52-A1200s [アズールブルー]",
-          "brand": "ブラウン",
-          "price": "¥9,318",
-          "rating": "4.50",
-          "reviewCount": "27",
-          "productUrl": "https://kakaku.com/item/K0001609408/?lid=20190108pricemenu_ranking_1_pricedown",
-          "signature": "ブラウン シリーズ5 52 a1200s アズールブルー"
-        },
-        {
-          "rank": 4,
-          "titleOriginal": "ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
-          "titleDisplay": "ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
-          "brand": "パナソニック",
-          "price": "¥23,480",
-          "rating": "4.75",
-          "reviewCount": "5",
-          "productUrl": "https://kakaku.com/item/K0001702474/?lid=20190108pricemenu_ranking_1_rating_pricedown",
-          "signature": "ラムダッシュpro 5 es l551d k マットブラック"
-        },
-        {
-          "rank": 5,
           "titleOriginal": "ラムダッシュ 3 ES-L321W-K [ブラック]",
           "titleDisplay": "ラムダッシュ 3 ES-L321W-K [ブラック]",
           "brand": "パナソニック",
@@ -239,7 +239,51 @@
           "signature": "ラムダッシュ 3 es l321w k ブラック"
         },
         {
+          "rank": 4,
+          "titleOriginal": "ラムダッシュ ES-LVFX-K [ブラック]",
+          "titleDisplay": "ラムダッシュ ES-LVFX-K [ブラック]",
+          "brand": "パナソニック",
+          "price": "¥17,300",
+          "rating": "4.54",
+          "reviewCount": "8",
+          "productUrl": "https://kakaku.com/item/K0001719182/?lid=20190108pricemenu_ranking_1_pricedown",
+          "signature": "ラムダッシュ es lvfx k ブラック"
+        },
+        {
+          "rank": 5,
+          "titleOriginal": "ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
+          "titleDisplay": "ラムダッシュPRO 5 ES-L551D-K [マットブラック]",
+          "brand": "パナソニック",
+          "price": "¥23,480",
+          "rating": "4.75",
+          "reviewCount": "5",
+          "productUrl": "https://kakaku.com/item/K0001702474/?lid=20190108pricemenu_ranking_1_rating_pricedown",
+          "signature": "ラムダッシュpro 5 es l551d k マットブラック"
+        },
+        {
           "rank": 6,
+          "titleOriginal": "ES-RT1AU-A [ダークネイビー]",
+          "titleDisplay": "ES-RT1AU-A [ダークネイビー]",
+          "brand": "パナソニック",
+          "price": "¥4,026",
+          "rating": "3.93",
+          "reviewCount": "24",
+          "productUrl": "https://kakaku.com/item/K0001528595/?lid=20190108pricemenu_ranking_2_pricedown",
+          "signature": "es rt1au a ダークネイビー"
+        },
+        {
+          "rank": 6,
+          "titleOriginal": "ブラウン シリーズ5 52-A1200s [アズールブルー]",
+          "titleDisplay": "ブラウン シリーズ5 52-A1200s [アズールブルー]",
+          "brand": "ブラウン",
+          "price": "¥9,280",
+          "rating": "4.50",
+          "reviewCount": "27",
+          "productUrl": "https://kakaku.com/item/K0001609408/?lid=20190108pricemenu_ranking_2_pricedown",
+          "signature": "ブラウン シリーズ5 52 a1200s アズールブルー"
+        },
+        {
+          "rank": 8,
           "titleOriginal": "ラムダッシュ 3 ES-L322D-A [ダークネイビー]",
           "titleDisplay": "ラムダッシュ 3 ES-L322D-A [ダークネイビー]",
           "brand": "パナソニック",
@@ -250,48 +294,26 @@
           "signature": "ラムダッシュ 3 es l322d a ダークネイビー"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "titleOriginal": "ラムダッシュPRO 5 ES-L551U-S [チタンシルバー]",
           "titleDisplay": "ラムダッシュPRO 5 ES-L551U-S [チタンシルバー]",
           "brand": "パナソニック",
-          "price": "¥21,850",
+          "price": "¥21,399",
           "rating": "4.28",
           "reviewCount": "11",
           "productUrl": "https://kakaku.com/item/K0001702473/?lid=20190108pricemenu_ranking_2_pricedown",
           "signature": "ラムダッシュpro 5 es l551u s チタンシルバー"
         },
         {
-          "rank": 8,
-          "titleOriginal": "ラムダッシュPRO 5 ES-L571U-S [チタンシルバー]",
-          "titleDisplay": "ラムダッシュPRO 5 ES-L571U-S [チタンシルバー]",
-          "brand": "パナソニック",
-          "price": "¥31,480",
-          "rating": "4.59",
-          "reviewCount": "12",
-          "productUrl": "https://kakaku.com/item/K0001702475/?lid=20190108pricemenu_ranking_2_pricedown",
-          "signature": "ラムダッシュpro 5 es l571u s チタンシルバー"
-        },
-        {
-          "rank": 9,
-          "titleOriginal": "ラムダッシュ パームイン LITE ES-P330U",
-          "titleDisplay": "ラムダッシュ パームイン LITE ES-P330U",
-          "brand": "パナソニック",
-          "price": "¥16,200",
-          "rating": "4.07",
-          "reviewCount": "16",
-          "productUrl": "https://kakaku.com/item/J0000047800/?lid=20190108pricemenu_ranking_2",
-          "signature": "ラムダッシュ パームイン lite es p330u"
-        },
-        {
           "rank": 10,
-          "titleOriginal": "V8 Series IZF-V855W",
-          "titleDisplay": "V8 Series IZF-V855W",
-          "brand": "マクセルイズミ",
-          "price": "¥8,800",
-          "rating": "4.27",
-          "reviewCount": "12",
-          "productUrl": "https://kakaku.com/item/J0000049060/?lid=20190108pricemenu_ranking_2",
-          "signature": "v8 series izf v855w"
+          "titleOriginal": "ブラウン NEVO 110C",
+          "titleDisplay": "ブラウン NEVO 110C",
+          "brand": "ブラウン",
+          "price": "¥57,853",
+          "rating": "3.00",
+          "reviewCount": "2",
+          "productUrl": "https://kakaku.com/item/J0000050911/?lid=20190108pricemenu_ranking_2",
+          "signature": "ブラウン nevo 110c"
         }
       ]
     }
